@@ -1,0 +1,21 @@
+[package]
+name = "instax-pal"
+version = "0.1.0"
+edition = "2024"
+description = "Linux CLI, TUI and virtual webcam for FUJIFILM instax Pal / Pal 2"
+
+[dependencies]
+anyhow = "1.0.105"
+bluer = { version = "0.17.4", features = ["bluetoothd", "rfcomm"] }
+chrono = { version = "0.4", default-features = false, features = ["clock"] }
+clap = { version = "4.6.10", features = ["derive"] }
+crossterm = "0.29.0"
+futures = "0.3.34"
+hex = "0.4.3"
+jpeg-decoder = "0.3.2"
+jpeg-encoder = "0.7.1"
+libc = "0.2.191"
+pipewire-vircam = "0.7.1"
+ratatui = "0.30.2"
+tokio = { version = "1.54.2", features = ["rt-multi-thread", "macros", "time", "sync", "signal", "io-util", "process"] }
+v4l = "0.14.0"
